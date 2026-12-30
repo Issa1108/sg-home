@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b3d2e">
+  <title>Supreme Gold Hub</title>
+  <link rel="manifest" href="manifest.json">
+  <style>
+    :root { --green:#0b3d2e; --gold:#c9a227; --bg:#f6f4ef; }
+    * { box-sizing:border-box; font-family:system-ui,-apple-system,sans-serif; }
+    body { margin:0; background:var(--bg); color:#222; padding-bottom:30px; }
+    header {
+      background:var(--green);
+      color:var(--gold);
+      padding:22px 16px;
+      text-align:center;
+      box-shadow:0 3px 10px rgba(0,0,0,0.15);
+    }
+    header h1 { margin:0; font-size:22px; letter-spacing:0.5px; }
+    header p { margin:4px 0 0; font-size:12px; color:#d9e6e1; }
+    .container { padding:16px; max-width:500px; margin:auto; }
+    .grid {
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:12px;
+    }
+    .app-card {
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      background:#fff;
+      border-radius:16px;
+      padding:20px 12px;
+      text-decoration:none;
+      color:#111;
+      box-shadow:0 2px 10px rgba(0,0,0,0.06);
+      border:1.5px solid #e6e2d8;
+      transition:transform 0.1s;
+    }
+    .app-card:active { transform:scale(0.97); }
+    .icon { font-size:32px; margin-bottom:8px; }
+    .title { font-size:15px; font-weight:700; color:var(--green); }
+    .desc { font-size:11px; color:#666; margin-top:3px; }
+    .full { grid-column:span 2; }
+    .note {
+      text-align:center;
+      font-size:12px;
+      color:#777;
+      margin-top:18px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Supreme Gold Tea</h1>
+  <p>All-in-One Business Launcher</p>
+</header>
+
+<div class="container">
+  <div class="grid">
+    <a class="app-card" href="https://issa1108.github.io/sg-accounts/">
+      <div class="icon">💰</div>
+      <div class="title">Accounts</div>
+      <div class="desc">Credit, Collection &amp; Balance</div>
+    </a>
+
+    <a class="app-card" href="https://issa1108.github.io/sg-stock/">
+      <div class="icon">📦</div>
+      <div class="title">Finished Stock</div>
+      <div class="desc">Sales, Cart &amp; Alerts</div>
+    </a>
+
+    <a class="app-card" href="https://issa1108.github.io/sg-raw-tea/">
+      <div class="icon">🍃</div>
+      <div class="title">Raw Tea Stock</div>
+      <div class="desc">Bags, KG &amp; Buyer Bills</div>
+    </a>
+
+    <a class="app-card" href="https://issa1108.github.io/sg-routes/">
+      <div class="icon">🗺️</div>
+      <div class="title">Routes &amp; Print</div>
+      <div class="desc">Line Shops &amp; A4 Sheet</div>
+    </a>
+
+    <a class="app-card full" href="https://issa1108.github.io/sg-quotes/">
+      <div class="icon">🧾</div>
+      <div class="title">Rate Card &amp; Quotes</div>
+      <div class="desc">SS, Stockist, Retailer &amp; MRP WhatsApp Quote</div>
+    </a>
+  </div>
+
+  <div class="note">
+    Tap any app above to open it directly. All data stays safely inside your separate Google Sheets.
+  </div>
+</div>
+
+<script>
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+</script>
+</body>
+</html>
